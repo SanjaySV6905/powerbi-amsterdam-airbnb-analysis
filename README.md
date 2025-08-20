@@ -41,9 +41,3 @@ Data Modeling & Calculations: DAX (Data Analysis Expressions) for creating advan
 
 Data Preparation (Initial): Jupyter Notebook with Python (Pandas library).
 
-How to View the Project
-Download the amsterdam_final_project.pbix file from this repository.
-
-Open the file using Power BI Desktop.
-
-Explore the four interactive pages to analyze the data.
